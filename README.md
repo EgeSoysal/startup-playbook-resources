@@ -4,12 +4,13 @@ A curated collection of free startup courses, high-signal talks, podcasts, and t
 
 ## Contents
 
-| Section | File Link | Open URL | Description |
-| :--- | :--- | :--- | :--- |
-| **Free Startup Courses** | [courses/free-startup-courses.md](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/courses/free-startup-courses.md) | https://github.com/EgeSoysal/startup-playbook-resources/blob/main/courses/free-startup-courses.md | YC Startup School, Stanford CS183B, Techstars Venture Deals, MIT Entrepreneurship 101, and Harvard Business School. |
-| **Best Startup Videos** | [media/best-startup-videos.md](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/best-startup-videos.md) | https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/best-startup-videos.md | Talks on idea evaluation, funding, growth, and consumer virality. |
-| **Podcasts** | [media/podcasts.md](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/podcasts.md) | https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/podcasts.md | Long-form conversations with founders, operators, and investors. |
-| **Top 20 Accelerators and VC Funds** | [investors/top-20-accelerators-and-vcs.md](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/investors/top-20-accelerators-and-vcs.md) | https://github.com/EgeSoysal/startup-playbook-resources/blob/main/investors/top-20-accelerators-and-vcs.md | Overview, focus stages, investment models, and notable portfolios. |
+| Free Startup Courses | Best Startup Videos |
+| :---: | :---: |
+| [![Free Startup Courses](https://opengraph.githubassets.com/1/EgeSoysal/startup-playbook-resources/blob/main/courses/free-startup-courses.md)](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/courses/free-startup-courses.md) | [![Best Startup Videos](https://opengraph.githubassets.com/1/EgeSoysal/startup-playbook-resources/blob/main/media/best-startup-videos.md)](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/best-startup-videos.md) |
+
+| Podcasts | Top 20 Accelerators and VC Funds |
+| :---: | :---: |
+| [![Podcasts](https://opengraph.githubassets.com/1/EgeSoysal/startup-playbook-resources/blob/main/media/podcasts.md)](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/media/podcasts.md) | [![Top 20 Accelerators and VC Funds](https://opengraph.githubassets.com/1/EgeSoysal/startup-playbook-resources/blob/main/investors/top-20-accelerators-and-vcs.md)](https://github.com/EgeSoysal/startup-playbook-resources/blob/main/investors/top-20-accelerators-and-vcs.md) |
 
 ## Structure
 
